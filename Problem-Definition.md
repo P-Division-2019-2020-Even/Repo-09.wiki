@@ -1,7 +1,9 @@
 ## Need Statement
+###
 A new shopping mall which has opened in Hubli is interested to have an innovative interactive robotic game in their gaming center. Though claw machine was mentioned by their client as an example, she is not very keen on that game machine.
 
 ### 1.1 Question and Answers
+###
 <p align="center">Table 1: Customer and Client Conversation</p>
 
 |Sl.No.|Questions|Answer|Objective/<br>Function/<br>Constraint| 
@@ -12,13 +14,13 @@ A new shopping mall which has opened in Hubli is interested to have an innovativ
 |**4**|Should the machine be portable?|Yes|Objective|
 |**5**|What should be the dimensions of the machine?|It should not exceed<br>* Length= 2ft<br>* Breadth= 1.5ft<br>* Height= 1ft|Constraint|
 |**6**|What is the budget of your machine?|It should not exceed ₹4000|Constraint|
-|**7**|What should be the maximum weight of the machine?|4-5 kgs|Constraint|
+|**7**|What should be the maximum weight of the machine?|5 kgs|Constraint|
 |**8**|Do you want the game to be single player or multiplayer?|I want a single player game|Objective|
 |**9**|What other functions do you want in the game?|* It should offer atleast 5 rounds to the player with gradually increasing difficulty<br>* It should have a specified time limit for each round<br>* It should give alerts at every point during the gameplay<br>* It should display score<br>* It should be able to record and change high scores|Function| 
 |**10**|How do you want its controlling interface?|It should be user friendly|Objective|
 
 ### 1.2 Identifying Client's Objectives
-
+###
 <p align="center">Table 2: Identified Objectives</p>
 
 |Sl.No.|Objectives|
@@ -36,12 +38,13 @@ A new shopping mall which has opened in Hubli is interested to have an innovativ
 ***********
 
 ### 1.3 Identifying Constraints
+###
 <p align="center">Table 3: Identified Constraints</p>
 
 |Sl.no.|Constraints|
 |:----:|:----------|
 |**1**|Dimensions should not exceed 2 cubic feet|
-|**2**|It should not weigh more than 4-5 kgs|
+|**2**|It should not weigh more than 5 kgs|
 |**3**|Budget should not exceed ₹4000|
 ******
 **Problem Definition Version 1.2**
@@ -49,6 +52,7 @@ A new shopping mall which has opened in Hubli is interested to have an innovativ
 **********
 
 ### 1.4 Establishing Functions
+###
 <p align="center">Table 4: Established Functions</p>
 
 |Sl.No.|Functions|
@@ -58,9 +62,10 @@ A new shopping mall which has opened in Hubli is interested to have an innovativ
 |**3**|It should give alerts at various point during the gameplay|
 |**4**|It should have a score monitor|
 |**5**|It should be able to keep a record of the highest score obtained|
+|**6**|It should prompt the player whenever he/she fails to achieve the target|
 
 ***************
  ## Problem Definition Version 1.3
 ###
->**To design a portable gaming machine which offers a challenging gameplay and has a proper player to machine interaction. It should be compact and cheaper than the other gaming machines available in the market. It should be good enough to attract more and more people in the gaming zone. It should not cost more than ₹4000. The machine should not consume more than 2 cubic feets and should weigh less than 4-5 kg. The gaming machine should support single player game and should offer multiple rounds to the player upto at least 5 rounds. The gaming machine should display appropriate messages and indicate when the game is over by means of a buzzer. If a player scores more than the previous high score, the machine should give an alert. When the player fails to achieve all the targets within the given time interval, it should make some sort of sound to prompt the user that the game has ended.**
+>**To design a portable gaming machine which offers a challenging gameplay and has a proper player to machine interaction. It should be compact and cheaper than the other gaming machines available in the market. It should be good enough to attract more and more people in the gaming zone. It should not cost more than ₹4000. The machine should not consume more than 2 cubic feets and should weigh less than 5 kgs. The gaming machine should support single player game and should offer multiple rounds to the player upto at least 5 rounds. The gaming machine should display appropriate messages and alert at various points of the gameplay. It should be able to keep a record of the highest score obtained and keep on giving alerts whenever someone crosses the recent high score. When the player fails to achieve the target within the set time, it should prompt the user that the game has ended.**
 **********************
