@@ -3,5 +3,5 @@ To design a portable gaming machine which offers a challenging gameplay and has 
 
 
 |name|class|
-------------
+|----|-----|
 |ankit|P|
