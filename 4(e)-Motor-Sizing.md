@@ -19,7 +19,7 @@ Force = M x a = 0.064 x 9.8 = 0.6272 N
 
 Torque = Force x Dist = 0.6272 x 5.1 = 3.198 Kg-cm
 
-According to the calculations the motor required is of 60 rpm.     
+**According to the calculations the motor required is of 60 rpm.     **
 
 ## Servo Motor
 Density of acrylic sheet = 1.185 g/cubic cm<br>
@@ -35,7 +35,7 @@ Factor of safety = 1.5
 
 Therefore, Torque = 6.0252 x 1.5 = 9.0372 kg-cm
 
-Servo motor which meets this requirement is MG995 Servo with torque of 10 kg-cm at 4.8 V   
+**Servo motor which meets this requirement is MG995 Servo with torque of 10 kg-cm at 4.8 V **  
 
 
 
